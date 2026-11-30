@@ -4,16 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="49f5b8f0-59b7-433d-b0f3-a7ac48c5d15a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/team_project.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Augmentation.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Distribution.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Transformation.py" afterDir="false" />
-    </list>
+    <list default="true" id="49f5b8f0-59b7-433d-b0f3-a7ac48c5d15a" name="Changes" comment="Distribution.py, Augmentation.py, Transformation.py" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -29,6 +20,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/kamilyashakirova/team_project.git",
+    "accountId": "e5689cb8-7824-4e30-a382-565b8de6ed43"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 2
 }]]></component>
@@ -65,6 +62,19 @@
       <option name="presentableId" value="Default" />
       <updated>1796012716038</updated>
     </task>
+    <task id="LOCAL-00001" summary="Distribution.py, Augmentation.py, Transformation.py">
+      <option name="closed" value="true" />
+      <created>1796014435561</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796014435561</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Distribution.py, Augmentation.py, Transformation.py" />
+    <option name="LAST_COMMIT_MESSAGE" value="Distribution.py, Augmentation.py, Transformation.py" />
   </component>
 </project>
