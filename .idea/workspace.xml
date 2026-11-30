@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="49f5b8f0-59b7-433d-b0f3-a7ac48c5d15a" name="Changes" comment="apple,grape" />
+    <list default="true" id="49f5b8f0-59b7-433d-b0f3-a7ac48c5d15a" name="Changes" comment="apple,grape1" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -92,12 +92,21 @@
       <option name="project" value="LOCAL" />
       <updated>1796015540688</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="apple,grape1">
+      <option name="closed" value="true" />
+      <created>1796016177536</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796016177536</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Distribution.py, Augmentation.py, Transformation.py" />
     <MESSAGE value="apple,grape" />
-    <option name="LAST_COMMIT_MESSAGE" value="apple,grape" />
+    <MESSAGE value="apple,grape1" />
+    <option name="LAST_COMMIT_MESSAGE" value="apple,grape1" />
   </component>
 </project>
